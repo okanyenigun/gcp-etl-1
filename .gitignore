@@ -1,0 +1,7 @@
+.env
+venv
+*.json
+*.log
+*.pyc
+__pycache__/
+*.csv
